@@ -1,0 +1,128 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+    color: #333;
+}
+
+.page-wrapper {
+    max-width: 1200px;
+    margin: 80px auto 100px;
+    padding: 0 20px;
+}
+
+.register-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 50px;
+    max-width: 450px;
+    width: 100%;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.register-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.register-card h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #003366;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.register-card h1 span {
+    color: #ff6b6b;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #003366;
+}
+
+.register-form input {
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.register-form input:focus {
+    border-color: #003366;
+    box-shadow: 0 0 8px rgba(0,51,102,0.2);
+    outline: none;
+}
+
+.btn-submit {
+    background: linear-gradient(135deg, #003366, #0055aa);
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: linear-gradient(135deg, #0055aa, #003366);
+    box-shadow: 0 4px 15px rgba(0,51,102,0.3);
+}
+
+.btn-cancel {
+    display: inline-block;
+    margin-top: 12px;
+    text-align: center;
+    width: 100%;
+    padding: 10px 0;
+    color: #003366;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #003366;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-cancel:hover {
+    background: #003366;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.success {
+    color: #28a745;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .register-card { padding: 30px 25px; }
+    .register-card h1 { font-size: 1.8rem; }
+}

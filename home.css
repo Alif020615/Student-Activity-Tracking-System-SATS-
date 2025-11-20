@@ -1,0 +1,190 @@
+body {
+  margin:0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #00172d, #004e92); /* solid background */
+  color: #fff;
+}
+
+.main-content {
+  padding-top: 70px; /* offset for navbar height */
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Optional subtle animated background overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08), transparent 40%),
+              radial-gradient(circle at 80% 80%, rgba(255,255,255,0.05), transparent 40%);
+  z-index: -1;
+  animation: bgmove 20s linear infinite alternate;
+}
+@keyframes bgmove {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
+
+/* ===== Slideshow ===== */
+.slideshow-container {
+  max-width: 1200px;
+  width: 90%;
+  position: relative;
+  margin: 60px auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.mySlides {
+  display: none;
+}
+
+.mySlides img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Dots */
+.dot {
+  height: 14px;
+  width: 14px;
+  margin: 0 4px;
+  background-color: rgba(255,255,255,0.4);
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.4s ease, transform 0.3s;
+  cursor: pointer;
+}
+.dot:hover {
+  transform: scale(1.2);
+}
+.active {
+  background-color: #fff;
+}
+
+/* Fade Animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+@keyframes fade {
+  from { opacity: 0.4; }
+  to { opacity: 1; }
+}
+
+/* ===== Section Titles ===== */
+.title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 40px 0 15px;
+  color: #962f2f;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.2);
+}
+
+.title-1 {
+  color: #f12828;
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+/* ===== Cards ===== */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  margin: 30px auto 60px;
+  max-width: 1300px;
+}
+
+.card {
+  width: 300px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  color: #ad8282;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid rgba(158, 37, 37, 0.801);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(214, 68, 68, 0.2);
+}
+
+.card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.card-content {
+  padding: 18px;
+  text-align: center;
+}
+
+.card-content h2 {
+  margin: 0 0 10px;
+  font-size: 1.3rem;
+  color: #962828;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #050505;
+  line-height: 1.5;
+}
+
+/* ===== Buttons ===== */
+.view-all-button {
+  text-align: center;
+  margin: 30px 0 50px;
+}
+
+.button-89 {
+  --b: 3px;
+  --s: .45em;
+  --color: #963737;
+  padding: calc(.5em + var(--s)) calc(1em + var(--s));
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--color);
+  background: transparent;
+  border: none;
+  outline: var(--b) solid rgba(255,255,255,0.3);
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  border-radius: 6px;
+}
+
+.button-89:hover {
+  color: #d84f47;
+  background-color: #fff;
+  outline-color: #000000;
+}
+
+/* ===== Footer ===== */
+.copyright {
+  background-color: rgba(0,0,0,0.8);
+  padding: 15px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #fff;
+  letter-spacing: 1px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}

@@ -1,0 +1,12 @@
+/* style.css - global layout and background */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f5f7fa; /* global background */
+    color: #333;
+}
+
+.page-wrapper {
+    margin-top: 80px; /* same height as navbar */
+    padding: 20px;
+}

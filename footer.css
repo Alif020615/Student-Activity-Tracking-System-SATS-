@@ -1,0 +1,126 @@
+/* === GENERAL STYLE === */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    color: #000;
+}
+
+/* === FOOTER CONTAINER === */
+.footer-container {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border-top: 2px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 -4px 30px rgba(0, 0, 0, 0.05);
+    position: relative;
+}
+
+/* === FOOTER MAIN === */
+footer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.footer-section {
+    flex: 1 1 250px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-section:hover {
+    transform: translateY(-5px);
+}
+
+/* === HEADINGS === */
+.footer-section h3 {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #003049;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.footer-section h3::after {
+    content: '';
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(90deg, #027b8b, #014f63);
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* === LINKS === */
+.list-redirect {
+    list-style: none;
+    padding: 0;
+}
+
+.list-redirect li {
+    margin: 8px 0;
+}
+
+.list-redirect a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.list-redirect a:hover {
+    color: #027b8b;
+    text-shadow: 0 0 8px rgba(2, 123, 139, 0.4);
+}
+
+/* === CONTACT INFO === */
+.contact-info p {
+    margin: 6px 0;
+    font-size: 1em;
+}
+
+/* === MAP === */
+.map-container {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(2, 123, 139, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.map-container:hover {
+    transform: scale(1.03);
+}
+
+/* === FOOTER BOTTOM === */
+.footer-bottom {
+    text-align: center;
+    padding: 25px 0;
+    background: linear-gradient(180deg, #027b8b 0%, #014f63 100%);
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-image {
+    width: 140px;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+}
+
+.footer-bottom p {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+}

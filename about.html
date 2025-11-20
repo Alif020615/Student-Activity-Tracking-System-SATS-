@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | HEP</title>
+  <link rel="stylesheet" href="about.css">
+  <script src="https://kit.fontawesome.com/dbed6b6114.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <h1 class="hero-title">Hal Ehwal Pelajar (HEP)</h1>
+      <p class="hero-subtitle">Supporting students beyond the classroom</p>
+    </div>
+    <img src="images/B8.jpg" class="hero-img" alt="HEP Banner">
+  </section>
+
+  <!-- About HEP -->
+  <section class="about-section fade-in">
+    <div class="container">
+      <h2>About <span>HEP</span></h2>
+      <p>
+        The Hal Ehwal Pelajar (HEP) department is dedicated to nurturing student growth, 
+        ensuring welfare, and encouraging active participation in co-curricular and community programs. 
+        HEP strives to build well-rounded graduates who are academically competent, socially responsible, 
+        and future-ready.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="cards-section slide-up">
+    <div class="container">
+      <div class="card">
+        <i class="fas fa-bullseye card-icon"></i>
+        <h3>Our Mission</h3>
+        <p>To provide holistic student services, foster leadership qualities, 
+           and support student welfare in all aspects of university life.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-eye card-icon"></i>
+        <h3>Our Vision</h3>
+        <p>To be the leading student affairs department in Malaysia, 
+           shaping balanced individuals who contribute to society and the nation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Life -->
+  <section class="student-life parallax">
+    <div class="overlay">
+      <h2>Student Life at UPTM</h2>
+      <p>
+        Through various clubs, sports, and community initiatives, HEP ensures 
+        every student has the opportunity to thrive, discover their potential, 
+        and create lifelong memories.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact HEP -->
+  <section class="contact-section fade-in">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>Have questions or need support? Reach out to our HEP office for assistance.</p>
+      <a href="contact.html" class="btn">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer-container"></div>
+
+  <script>
+    // Load Navbar
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('navbar-container').innerHTML = html;
+      });
+
+    // Load Footer
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('footer-container').innerHTML = html;
+      });
+  </script>
+</body>
+</html>

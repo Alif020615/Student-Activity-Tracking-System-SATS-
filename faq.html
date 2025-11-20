@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>FAQ - HEP Tracking System</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="faq.css">
+        <script src="https://kit.fontawesome.com/dbed6b6114.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div id="navbar-container"></div>
+    <div id="faq">
+      <h1 id="title">FAQ</h1>
+      <ul>
+        <li>
+          <input type="checkbox" checked>
+          <i></i>
+          <h2>What is the HEP Tracking System?</h2>
+          <p>
+            The HEP Tracking System is a web platform developed to help students and administrators record, monitor, 
+            and manage participation in academic, co-curricular, and sports activities. 
+            It allows both students and the HEP office to keep track of student engagement in real time.
+          </p>
+        </li>
+
+        <li>
+          <input type="checkbox" checked>
+          <i></i>
+          <h2>How do I register as a student?</h2>
+          <p>
+            Students can register by clicking the "Register" button on the home page. 
+            You’ll need to provide your student ID, email, and a secure password. 
+            Once registered, you can log in to access your personal dashboard and start submitting your activity records.
+          </p>
+        </li>
+
+        <li>
+          <input type="checkbox" checked>
+          <i></i>
+          <h2>Who can access the system?</h2>
+          <p>
+            The system is open to two main user roles: students and administrators (HEP staff). 
+            Students can submit and review their records, while administrators can verify, manage, and monitor student submissions.
+          </p>
+        </li>
+
+        <li>
+          <input type="checkbox" checked>
+          <i></i>
+          <h2>What kind of activities can I track?</h2>
+          <p>
+            Students can track participation in sports, co-curricular programs, community service, and academic-related events. 
+            The system provides a structured form where you can fill in details such as activity type, date, score/achievement, and remarks.
+          </p>
+        </li>
+
+        <li>
+          <input type="checkbox" checked>
+          <i></i>
+          <h2>Can I edit or update my submission?</h2>
+          <p>
+            Yes, you can update your submission by logging into your dashboard. 
+            Each activity entry can be viewed, and depending on its status (pending or approved), 
+            you may edit or delete the record before it is finalized by the HEP office.
+          </p>
+        </li>
+
+        <li>
+          <input type="checkbox" checked>
+          <i></i>
+          <h2>How does the admin verification work?</h2>
+          <p> 
+            Once a student submits an activity record, it is sent to the HEP administrator for review. 
+            Admins can approve, reject, or request more information from the student. 
+            This ensures that all records are verified before being included in the student’s official portfolio.
+          </p>
+        </li>
+      </ul>
+    </div>
+
+    <br><br>
+
+    <div id="footer-container"></div>
+
+    <script>
+      // Load navbar
+      fetch('navbar.html')
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById('navbar-container').innerHTML = html;
+      });
+
+      // Load footer 
+      fetch('footer.html')
+          .then(response => response.text())
+          .then(html => {
+            document.getElementById('footer-container').innerHTML = html;
+      });
+    </script>
+
+  </body>
+</html>

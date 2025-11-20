@@ -1,0 +1,209 @@
+
+    /* Board background */
+    .announcement-board {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 50px;
+      background: url('images/A1.jpg') repeat center/cover;
+      border: 16px solid #341c03;
+      border-radius: 12px;
+      box-shadow: inset 0 0 40px rgba(0,0,0,0.4), 0 10px 30px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+    .announcement-board h1 {
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    }
+    .subtitle {
+      font-size: 1.2rem;
+      color: #ffe6c2;
+      margin-bottom: 40px;
+    }
+
+    /* Grid */
+    .grid-board {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      padding: 20px;
+    }
+
+/* Paper card */
+.announcement-card {
+  position: relative;
+  background: #fffef9;
+  padding: 25px 20px;
+  margin: 40px auto;
+  width: 280px;
+  min-height: 220px;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transform: rotate(-2deg) scale(0.95);
+  opacity: 0;
+  transition: transform 0.8s ease, opacity 0.8s ease, box-shadow 0.3s ease;
+
+  /* Torn irregular edges */
+  clip-path: polygon(
+    3% 0%, 97% 0%, 100% 8%, 98% 92%, 95% 100%, 
+    7% 100%, 0% 92%, 2% 8%
+  );
+
+  /* Paper texture */
+  background-image: url('images/A2.jpg');
+  background-size: cover;
+  background-position: center;
+  z-index: 1;
+}
+
+/* Paper curl shadows (make corners realistic) */
+.announcement-card::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0; left: 0;
+  background: radial-gradient(circle at top left, rgba(0,0,0,0.15), transparent 70%),
+              radial-gradient(circle at bottom right, rgba(0,0,0,0.15), transparent 70%);
+  pointer-events: none;
+  border-radius: 4px;
+  z-index: 1;
+}
+
+/* Pushpin on top */
+.announcement-card::after {
+  content: "";
+  width: 22px;
+  height: 22px;
+  background: radial-gradient(circle at 30% 30%, #ff5c5c, #8b0000 80%);
+  border-radius: 50%;
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow:
+    inset -2px -2px 4px rgba(0,0,0,0.5),
+    inset 2px 2px 4px rgba(255,255,255,0.6),
+    0 4px 6px rgba(0,0,0,0.6);
+  z-index: 3; /* always above paper */
+}
+
+/* Pin stem */
+.announcement-card .pin-stem {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 16px;
+  background: linear-gradient(to bottom, #ddd, #666);
+  border-radius: 2px;
+  box-shadow: 0 2px 3px rgba(0,0,0,0.5);
+  z-index: 2;
+}
+
+    .announcement-card.show {
+      transform: rotate(0deg) scale(1);
+      opacity: 1;
+    }
+    .announcement-card:hover {
+      transform: scale(1.04);
+      box-shadow: 0 14px 30px rgba(48, 42, 42, 0.35);
+    }
+
+/* Pushpin (with pin stem & pressed paper effect) */
+.announcement-card::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: radial-gradient(circle at 30% 30%, #ff5c5c, #a60000 70%);
+  border-radius: 50%;
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  /* Glossy head */
+  background-image: radial-gradient(circle at 25% 25%, rgba(255,255,255,0.9) 0%, transparent 40%),
+                    radial-gradient(circle at 70% 70%, #c80000, #7a0000 80%);
+  
+  box-shadow:
+    inset -2px -2px 5px rgba(0,0,0,0.4),
+    inset 2px 2px 4px rgba(255,255,255,0.6),
+    0 3px 6px rgba(0,0,0,0.6);
+  z-index: 5;
+}
+
+/* The pin stem (metal part) */
+.announcement-card::after {
+  content: "";
+  width: 4px;
+  height: 14px;
+  background: linear-gradient(to bottom, #ccc, #666);
+  border-radius: 2px;
+  position: absolute;
+  top: -2px;  /* connects under the head */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4;
+  box-shadow: 0 2px 3px rgba(0,0,0,0.5);
+}
+
+/* Subtle paper dent effect (as if pinned) */
+.announcement-card {
+  position: relative;
+  background: #fffbe9;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow:
+    0 4px 10px rgba(0,0,0,0.2),
+    inset 0 -3px 6px rgba(0,0,0,0.1);
+}
+
+
+    /* Card content */
+    .card-header {
+      border-bottom: 2px dashed #c28458;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      text-align: left;
+    }
+    .card-header h3 {
+      font-size: 1.4rem;
+      color: #333;
+      font-weight: bold;
+    }
+    .card-body {
+      text-align: left;
+    }
+    .card-body p {
+      margin-bottom: 12px;
+      color: #444;
+      font-size: 1rem;
+    }
+    .card-body img {
+      width: 100%;
+      max-height: 180px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-top: 8px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    }
+    .card-footer {
+      font-size: 0.85rem;
+      margin-top: 12px;
+      text-align: right;
+      color: #555;
+      font-style: italic;
+    }
+    .card-footer i {
+      margin-right: 5px;
+      color: #c28458;
+    }
+
+
+
+
+
